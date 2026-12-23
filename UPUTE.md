@@ -21,6 +21,37 @@ Stranica je podešena na `https://institutsvetiivanzlatousti.netlify.app`. Ako k
 2. U Netlifyju, projekt **institutsvetiivanzlatousti** → *Project configuration → Build & deploy → Link repository* → GitHub → `institut-web`. Build naredba ostaje prazna, mapa za objavu je korijen (`/`).
 3. Svaka promjena na GitHubu (i svako spremanje u uredniku) za minutu-dvije pojavi se na stranici.
 
+## Brza objava (vijesti, događanja i dokumenti, s pregledom prije objave)
+
+Adresa: `https://institutsvetiivanzlatousti.netlify.app/objava/` (i poveznica „Prijava za administratore“ na dnu stranice).
+
+1. Prvi put upišite GitHub ključ (vidi niže); preglednik ga pamti. Na tuđem računalu nakon rada kliknite **Odjava**.
+2. Odaberite **Vijest**, **Događanje** ili **Dokument**, upišite tekst, po želji dodajte fotografiju ili datoteku i kliknite **Dodaj u pripremu**. Ništa još nije javno.
+3. Desno uvijek vidite **pravu stranicu** sa svim pripremljenim izmjenama (okvir *U PRIPREMI*); ono što upravo pišete ima okvir *OVO PIŠETE*. Gumbima iznad pregleda birate gdje je gledate (Naslovnica, Novosti, Kalendar…), a gumbom **Mobitel** kako izgleda na mobitelu.
+4. Ispravci i uklanjanja postojećih objava (kartica **Objavljeno**) također najprije idu u pripremu.
+5. U kartici **Priprema** je popis svih izmjena; svaku možete **urediti** ili **izbaciti**, a pregled prikazuje stranicu sa svim izmjenama zajedno.
+6. Kad je sve u redu, kliknite **Objavi sve izmjene** – sve ide na stranicu odjednom i za 1–2 minute vidljivo je svima.
+
+Dokumenti su na stranici složeni u **mape po godinama** (od 2024. do tekuće godine; najnovija je otvorena). U Brzoj objavi u kartici **Dokument** odaberete **Godinu** – to je mapa u koju dokument ide – upišete naziv i povučete datoteku.
+
+**Tekstovi stranice (klikom):** u Brzoj objavi otvorite karticu **Tekstovi stranice**. Na stranici desno prijeđite mišem preko bilo kojeg teksta (naslov, odlomak, gumb, izbornik, podnožje) i kliknite ga – tekst se otvori lijevo, a promjenu odmah vidite na stranici. **Spremi u pripremu**, pa u **Pripremi** objavite sve odjednom. Stranicu birate izbornikom iznad pregleda; za engleski tekst u pregledu kliknite **EN**. Klik na vijest, događanje ili dokument otvara njegov ispravak.
+
+**Automatski prijevod na engleski:** kad je uključeno „Automatski prevedi na engleski“ (zadano), Brza objava pri spremanju u pripremu sama prevede naslov i tekst (besplatna usluga MyMemory, oko 50.000 znakova dnevno). Prijevod je strojni – u pregledu kliknite **EN**, provjerite ga i po potrebi ispravite u polju „Engleska verzija“. Isto vrijedi za tekstove stranice: promjena hrvatskog teksta sama doda i engleski prijevod.
+
+Pripremljene izmjene čuvaju se u pregledniku na računalu na kojem ste ih napravili, dok ih ne objavite ili odbacite.
+Za ostalo (tekstovi rubrika, projekti, slike u odjeljcima…) koristite **Napredno uređivanje** (`/admin/`) – ondje se izmjene spremaju odmah, bez pripreme.
+
+## Prijava PIN-om (postavlja se jednom)
+
+1. Napravite GitHub ključ (upute u sljedećem odjeljku) i kopirajte ga.
+2. U Netlifyju otvorite projekt → **Project configuration → Environment variables → Add a variable → Add a single variable** i dodajte dvije varijable:
+   - **Key:** `ADMIN_LOZINKA` – **Value:** vaš PIN (preporuka: najmanje 6 znamenki, ne datum rođenja ni 123456)
+   - **Key:** `GITHUB_KLJUC` – **Value:** GitHub ključ (github_pat_…)
+3. **Deploys → Trigger deploy → Deploy project** (da Netlify učita nove varijable).
+4. Na `…netlify.app/objava/` upišite PIN i kliknite **Prijavi se**. Uz „Zapamti me na ovom računalu“ PIN na tom računalu više ne trebate upisivati.
+
+PIN se nigdje ne vidi – čuva ga Netlify, ne nalazi se u kodu stranice. Nakon 5 pogrešnih pokušaja prijava se zaključa na 15 minuta. PIN mijenjate tako da u Netlifyju promijenite `ADMIN_LOZINKA` i ponovno pokrenete objavu (korak 3). Kad GitHub ključ istekne, napravite novi i upišite ga u `GITHUB_KLJUC`.
+
 ## Prijava urednika (GitHub ključ)
 
 Urednik je **Sveltia CMS** na adresi `…netlify.app/admin/`. Ne treba Netlify Identity.

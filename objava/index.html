@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="robots" content="noindex, nofollow"/>
+<title>Brza objava | Institut Sveti Ivan Zlatousti</title>
+<link rel="icon" type="image/png" href="../favicon.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600&amp;display=swap"/>
+<style>
+:root{--forest:#111c2f;--forest2:#1a2942;--gold:#c5a46a;--sand:#f8f5ee;--cream:#f0e9dc;--ink:#232933;--muted:#696d74;--line:#e4ded2;--ok:#2f7a4a;--err:#a33a2c}
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;font-family:'DM Sans',Arial,sans-serif;color:var(--ink);background:var(--sand);font-size:15px;line-height:1.5}
+button,input,select,textarea{font:inherit;color:inherit}a{color:inherit}
+.top{height:60px;background:var(--forest);color:#fff;display:flex;align-items:center;gap:18px;padding:0 20px;position:sticky;top:0;z-index:5}
+.top .brand{font:600 19px 'Playfair Display',Georgia,serif;white-space:nowrap}.top .brand small{display:block;font:700 10px 'DM Sans';letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+.top nav{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}.top nav a,.top nav button{background:none;border:1px solid #ffffff33;color:#fff;padding:7px 12px;border-radius:3px;text-decoration:none;font-size:13px;cursor:pointer;white-space:nowrap}.top nav a:hover,.top nav button:hover{border-color:var(--gold)}
+.app{display:grid;grid-template-columns:440px 1fr;height:calc(100vh - 60px)}
+.panel{overflow:auto;padding:22px 22px 60px;border-right:1px solid var(--line);background:#fffdf9}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-bottom:20px}.tabs button{border:1px solid var(--gold);background:transparent;padding:9px 6px;font-size:12.5px;font-weight:700;cursor:pointer;border-radius:3px;color:var(--forest)}.tabs button[aria-pressed=true]{background:var(--forest);color:#fff;border-color:var(--forest)}
+h1{font:600 24px/1.2 'Playfair Display',Georgia,serif;margin:0 0 4px;color:var(--forest)}.lead{color:var(--muted);margin:0 0 18px;font-size:14px}
+label.f{display:block;margin:0 0 14px}label.f>span{display:block;font-size:13px;font-weight:700;margin-bottom:5px}label.f>span em{font-style:normal;font-weight:400;color:var(--muted)}
+input[type=text],input[type=date],input[type=time],input[type=url],input[type=password],input[type=number],select,textarea{width:100%;padding:10px 12px;border:1px solid #d6cbba;background:#fff;border-radius:3px}textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:0;border-color:var(--gold)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.drop{border:2px dashed #cdbd9f;border-radius:6px;padding:16px;text-align:center;background:var(--sand);cursor:pointer;color:var(--muted);font-size:14px;position:relative}.drop.over{border-color:var(--forest);background:var(--cream)}.drop input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.drop img{max-width:100%;max-height:170px;display:block;margin:0 auto 8px;border-radius:3px}.drop b{color:var(--forest)}.rm{margin-top:6px;background:none;border:0;color:var(--err);text-decoration:underline;cursor:pointer;font-size:13px}
+details{border:1px solid var(--line);border-radius:4px;padding:10px 12px;margin:0 0 16px;background:#fff}details summary{cursor:pointer;font-weight:700;font-size:13px}details[open] summary{margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:3px;padding:12px 18px;font-weight:700;cursor:pointer}.btn-gold{background:var(--gold);color:var(--forest)}.btn-dark{background:var(--forest);color:#fff}.btn-line{background:transparent;border:1px solid var(--forest);color:var(--forest)}.btn:disabled{opacity:.55;cursor:wait}.btn.wide{width:100%;font-size:16px;padding:14px}
+.status{margin-top:14px;padding:12px 14px;border-radius:4px;font-size:14px;display:none}.status.show{display:block}.status.ok{background:#e8f3ec;color:var(--ok);border:1px solid #b7d8c2}.status.err{background:#f8e9e6;color:var(--err);border:1px solid #e6c1ba}.status.info{background:var(--cream);border:1px solid var(--line)}
+.status a{font-weight:700}
+.editing{background:var(--cream);border-left:4px solid var(--gold);padding:10px 12px;margin:0 0 16px;font-size:14px;display:none}.editing.show{display:block}.editing button{background:none;border:0;text-decoration:underline;cursor:pointer;padding:0;color:var(--forest);font-weight:700}
+.prev{display:flex;flex-direction:column;min-width:0;background:#e9e4da}
+.ptools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 14px;background:#fff;border-bottom:1px solid var(--line)}.ptools .lbl{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#ab8550;margin-right:4px}
+.seg{display:inline-flex;border:1px solid var(--gold);border-radius:3px;overflow:hidden}.seg button{white-space:nowrap;border:0;background:transparent;padding:7px 12px;font-size:13px;font-weight:600;cursor:pointer;color:var(--forest)}.seg button[aria-pressed=true]{background:var(--forest);color:#fff}
+.ptools .sp{flex:1}
+.stage{flex:1;overflow:auto;display:flex;justify-content:center;padding:0}.stage iframe{border:0;width:100%;height:100%;background:#fff;display:block}
+.stage.phone{padding:18px 0}.stage.phone iframe{width:390px;height:780px;max-height:calc(100% - 4px);border:10px solid #1b1b1d;border-radius:28px;box-shadow:0 10px 40px #0003}
+.hint{font-size:13px;color:var(--muted);padding:6px 14px 0}
+.list h3{font:600 17px 'Playfair Display',Georgia,serif;margin:18px 0 8px;color:var(--forest)}.item{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}.item div{flex:1;min-width:0}.item b{display:block;font-size:14px;line-height:1.35}.item small{color:var(--muted);font-size:12px}.item button{border:1px solid var(--line);background:#fff;padding:5px 9px;font-size:12px;border-radius:3px;cursor:pointer;white-space:nowrap}.item button.del{color:var(--err)}.chk{display:flex;gap:8px;align-items:center;font-size:14px;font-weight:600;margin:4px 0 12px;cursor:pointer}.chk input{width:18px;height:18px;accent-color:var(--forest)}.crumb{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#ab8550;margin:0 0 10px}.crumb b{background:var(--forest);color:#fff;padding:1px 6px;border-radius:3px;margin-left:6px;letter-spacing:.1em}.ptools select{width:auto;padding:6px 10px;border:1px solid var(--gold);border-radius:3px;background:#fff;font-size:13px;font-weight:600;color:var(--forest)}.badge{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:2px 7px;border-radius:10px;margin-bottom:3px;background:var(--cream);color:#7a5c2a}.badge.rem{background:#f8e9e6;color:var(--err)}.badge.ed{background:#e7eef8;color:#2b4f7f}.tabs b.n{display:inline-block;min-width:18px;padding:0 5px;margin-left:3px;border-radius:9px;background:#b4552f;color:#fff;font-size:11px}
+.login{max-width:560px;margin:50px auto;background:#fff;border:1px solid var(--line);padding:30px 32px;border-radius:6px}.login ol{padding-left:20px;font-size:14px}.login li{margin-bottom:6px}.login code{background:var(--cream);padding:1px 5px;border-radius:3px}
+[hidden]{display:none!important}
+@media(max-width:900px){.app{grid-template-columns:1fr;height:auto}.panel{border-right:0;overflow:visible}.prev{height:85vh}.top .brand small{display:none}.top nav a.adv{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="brand"><small>Institut Sveti Ivan Zlatousti</small>Brza objava</div>
+ <nav>
+  <a href="/" target="_blank" rel="noopener">Otvori stranicu ↗</a>
+  <a class="adv" href="/admin/">Napredno uređivanje</a>
+  <button id="logout" type="button" hidden>Odjava</button>
+ </nav>
+</header>
+
+<!-- PRIJAVA -->
+<section class="login" id="loginBox" hidden>
+ <h1>Prijava urednika</h1>
+ <div id="pinMode">
+  <p class="lead">Upišite svoj PIN.</p>
+  <label class="f"><span>PIN</span><input id="pinIn" type="password" inputmode="numeric" autocomplete="current-password" style="font-size:22px;letter-spacing:.3em;text-align:center"/></label>
+  <label class="chk"><input type="checkbox" id="remember" checked/> Zapamti me na ovom računalu</label>
+  <button class="btn btn-dark wide" id="pinBtn" type="button">Prijavi se</button>
+  <p style="text-align:center;margin:16px 0 0;font-size:13px"><a href="#" id="toToken">Prijava GitHub ključem</a></p>
+ </div>
+ <div id="tokenMode" hidden>
+  <p class="lead">Za prijavu ključem upišite GitHub ključ (počinje s github_pat_).</p>
+  <label class="f"><span>GitHub ključ</span><input id="tokenIn" type="password" autocomplete="off" spellcheck="false"/></label>
+  <button class="btn btn-dark wide" id="loginBtn" type="button">Prijavi se</button>
+  <p style="text-align:center;margin:16px 0 0;font-size:13px"><a href="#" id="toPin">Natrag na prijavu PIN-om</a></p>
+  <details style="margin-top:20px"><summary>Nemam ključ – kako ga napraviti?</summary>
+   <ol>
+    <li>Otvorite <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a> (prijavite se na GitHub ako treba).</li>
+    <li><b>Token name:</b> <code>urednik</code>; <b>Expiration:</b> npr. 1 godina.</li>
+    <li><b>Repository access:</b> <i>Only select repositories</i> → <code>institut-web</code>.</li>
+    <li><b>Permissions → Repository permissions → Contents:</b> <i>Read and write</i>.</li>
+    <li>Kliknite <b>Generate token</b>, kopirajte ključ i zalijepite ga ovdje.</li>
+   </ol>
+  </details>
+ </div>
+ <div class="status" id="loginStatus"></div>
+</section>
+
+<!-- UREDNIK -->
+<main class="app" id="appBox" hidden>
+ <div class="panel">
+  <div class="tabs" role="group" aria-label="Što objavljujete">
+   <button type="button" data-tab="news" aria-pressed="true">Vijest</button>
+   <button type="button" data-tab="events" aria-pressed="false">Događanje</button>
+   <button type="button" data-tab="documents" aria-pressed="false">Dokument</button>
+   <button type="button" data-tab="page" aria-pressed="false">Tekstovi stranice</button>
+   <button type="button" data-tab="queue" aria-pressed="false" id="qTab">Priprema</button>
+   <button type="button" data-tab="list" aria-pressed="false">Objavljeno</button>
+  </div>
+
+  <form id="form" autocomplete="off" novalidate>
+   <h1 id="formTitle">Nova vijest</h1>
+   <p class="lead" id="formLead">Pišite lijevo, a desno odmah vidite kako će izgledati na stranici. Ništa nije javno dok u <b>Pripremi</b> ne kliknete <b>Objavi sve izmjene</b>.</p>
+   <div class="editing" id="editing"><span id="editingTxt">Ispravljate postojeću objavu.</span> <button type="button" id="cancelEdit">Odustani i napiši novu</button></div>
+
+   <label class="f"><span>Naslov</span><input type="text" data-k="title" required/></label>
+
+   <div data-for="events">
+    <label class="f"><span>Vrsta događanja</span><select data-k="category">
+     <option>Predavanje</option><option>Konferencija</option><option>Duhovni susret</option><option>Priča pored Griča</option><option>Nastava Studija</option><option>Radionica</option><option>Liturgija</option><option>Svečanost</option><option>Ostalo</option>
+    </select></label>
+   </div>
+   <div data-for="documents">
+    <label class="f"><span>Vrsta dokumenta</span><select data-k="category">
+     <option>Studij</option><option>Statut</option><option>Plan rada</option><option>Izvješće</option><option>Financijski dokument</option><option selected>Ostalo</option>
+    </select></label>
+   </div>
+
+   <div data-for="news"><label class="f"><span>Datum objave</span><input type="date" data-k="date"/></label></div>
+   <div data-for="events">
+    <div class="row"><label class="f"><span>Datum</span><input type="date" data-k="date"/></label><label class="f"><span>Do datuma <em>(ako traje više dana)</em></span><input type="date" data-k="date_end"/></label></div>
+    <div class="row"><label class="f"><span>Početak</span><input type="time" data-k="time"/></label><label class="f"><span>Završetak <em>(nije obavezno)</em></span><input type="time" data-k="end_time"/></label></div>
+    <label class="f"><span>Mjesto</span><input type="text" data-k="place" placeholder="npr. Grkokatoličko sjemenište, Zagreb"/></label>
+   </div>
+   <div data-for="documents"><label class="f"><span>Godina <em>(mapa u kojoj će dokument stajati)</em></span><select data-k="year" id="yearSel"></select></label></div>
+
+   <label class="f"><span id="descLabel">Tekst</span><textarea data-k="description" placeholder="Kratki tekst koji se prikazuje na stranici."></textarea></label>
+
+   <div data-for="documents">
+    <div class="f" style="margin-bottom:14px"><span style="display:block;font-size:13px;font-weight:700;margin-bottom:5px">Datoteka <em style="font-style:normal;font-weight:400;color:var(--muted)">(PDF, Word, Excel…)</em></span>
+     <div class="drop" id="docDrop"><input type="file" id="docIn" accept=".pdf,.doc,.docx,.xls,.xlsx,.odt,.ods,.ppt,.pptx"/><div id="docInfo"><b>Kliknite ili povucite datoteku ovamo</b></div></div>
+    </div>
+   </div>
+
+   <div data-for="news events">
+    <div class="f" style="margin-bottom:14px"><span style="display:block;font-size:13px;font-weight:700;margin-bottom:5px">Fotografija <em style="font-style:normal;font-weight:400;color:var(--muted)">(nije obavezno)</em></span>
+     <div class="drop" id="imgDrop"><input type="file" id="imgIn" accept="image/*"/><div id="imgInfo"><b>Kliknite ili povucite sliku ovamo</b><br/>Slika se sama smanji na prikladnu veličinu.</div></div>
+     <button type="button" class="rm" id="imgRm" hidden>Ukloni fotografiju</button>
+    </div>
+   </div>
+
+   <div data-for="news events"><label class="f"><span>Poveznica <em>(nije obavezno, npr. na cijelu vijest)</em></span><input type="url" data-k="url" placeholder="https://..."/></label></div>
+
+   <details id="enBox"><summary>Engleska verzija</summary>
+    <p class="lead" style="font-size:13px;margin:0 0 10px">Ako je uključeno „Automatski prevedi na engleski“, ova se polja sama popune kad kliknete <b>Dodaj u pripremu</b>. Prijevod je strojni – pregledajte ga (u pregledu kliknite <b>EN</b>) i po potrebi ispravite.</p>
+    <button class="btn btn-line" id="trNow" type="button" style="margin-bottom:12px;padding:8px 14px">Prevedi sada</button>
+    <label class="f"><span>Naslov (EN)</span><input type="text" data-k="title_en"/></label>
+    <label class="f"><span>Tekst (EN)</span><textarea data-k="description_en" style="min-height:80px"></textarea></label>
+   </details>
+
+   <label class="chk"><input type="checkbox" class="autoEn" checked/> Automatski prevedi na engleski</label>
+   <button class="btn btn-gold wide" id="publish" type="submit">Dodaj u pripremu</button>
+   <div class="status" id="status"></div>
+  </form>
+
+  <div id="pageBox" hidden>
+   <h1>Uređivanje stranice</h1>
+   <p class="lead"><b>Kliknite bilo koji tekst</b> na stranici desno – naslov, odlomak, gumb, izbornik, podnožje – i promijenite ga ovdje. Promjenu odmah vidite na stranici. Klikom na <b>vijest, događanje ili dokument</b> otvara se njegov ispravak.</p>
+   <p class="lead" style="font-size:13px">Stranice birate izbornikom iznad pregleda ili u samoj stranici (prebacite na „Pregledavam“). Engleski tekst mijenjate tako da u pregledu kliknete <b>EN</b>.</p>
+   <div class="editing show" id="txtNone" style="background:#fff">Još niste odabrali tekst. Kliknite tekst na stranici desno.</div>
+   <div id="txtEdit" hidden>
+    <div class="crumb" id="txtWhere"></div>
+    <label class="f"><span>Tekst</span><textarea id="txtVal" style="min-height:170px"></textarea></label>
+    <details><summary>Kako oblikovati tekst</summary>
+     <ul style="font-size:13px;padding-left:18px;margin:0">
+      <li><code>*riječ*</code> – <em>kurziv</em> (zlatno istaknuto u naslovima)</li>
+      <li><code>**riječ**</code> – <b>podebljano</b></li>
+      <li><code>[tekst](https://adresa)</code> – poveznica</li>
+      <li>novi red – Enter; <span id="blkHelp">prazan red – novi odlomak; red koji počinje s <code>- </code> – popis; <code>## </code> – podnaslov</span></li>
+     </ul>
+    </details>
+    <div id="enTxtBox" hidden><label class="f"><span>Engleski tekst <em>(automatski prijevod – po potrebi ispravite)</em></span><textarea id="txtValEn" style="min-height:90px"></textarea></label></div>
+    <label class="chk" id="autoEnTxtRow"><input type="checkbox" class="autoEn" checked/> Automatski prevedi i engleski tekst</label>
+    <button class="btn btn-gold wide" id="txtSave" type="button">Spremi u pripremu</button>
+    <button class="btn btn-line wide" id="txtReset" type="button" style="margin-top:8px">Vrati kako je bilo</button>
+   </div>
+   <div class="status" id="txtStatus"></div>
+  </div>
+
+  <div class="list" id="queueBox" hidden>
+   <h1>Pregled izmjena prije objave</h1>
+   <p class="lead">Ovo su sve izmjene koje ste pripremili. Desno vidite stranicu sa <b>svim izmjenama zajedno</b>. Ništa od ovoga još nije javno.</p>
+   <div id="queueInner"></div>
+   <div id="queueActions" hidden>
+    <button class="btn btn-gold wide" id="publishAll" type="button">Objavi sve izmjene</button>
+    <button class="btn btn-line wide" id="discardAll" type="button" style="margin-top:8px">Odbaci sve pripremljeno</button>
+   </div>
+   <p class="lead" style="margin-top:14px;font-size:13px">Pripremljene izmjene čuvaju se na ovom računalu, u ovom pregledniku, dok ih ne objavite ili odbacite.</p>
+   <div class="status" id="queueStatus"></div>
+  </div>
+
+  <div class="list" id="listBox" hidden>
+   <h1>Objavljeno</h1>
+   <p class="lead">Zadnje vijesti, događanja i dokumenti na stranici. Ispravci i uklanjanja najprije idu u <b>Pripremu</b>.</p>
+   <div id="listInner">Učitavam…</div>
+   <div class="status" id="listStatus"></div>
+  </div>
+ </div>
+
+ <section class="prev" aria-label="Pregled stranice">
+  <div class="ptools">
+   <span class="lbl">Pregled</span>
+   <span class="seg" id="views"></span>
+   <span class="sp"></span>
+   <span class="seg"><button type="button" data-dev="pc" aria-pressed="true">Računalo</button><button type="button" data-dev="phone" aria-pressed="false">Mobitel</button></span>
+  </div>
+  <div class="hint" id="pvHint">Ovo je prava stranica sa svim pripremljenim izmjenama (okvir <b>U PRIPREMI</b>); ono što upravo pišete označeno je okvirom <b>OVO PIŠETE</b>. Posjetitelji ništa od toga još ne vide.</div>
+  <div class="stage" id="stage"><iframe id="pv" title="Pregled stranice" src="/?pregled=1#pocetna"></iframe></div>
+ </section>
+</main>
+
+<script src="objava.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# Netlify: stranica se objavljuje iz korijena repozitorija, bez izgradnje.
+# Funkcija netlify/functions/prijava.mjs omogućuje prijavu urednika lozinkom.
+[build]
+  publish = "."
+  functions = "netlify/functions"
